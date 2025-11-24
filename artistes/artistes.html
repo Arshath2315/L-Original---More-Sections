@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="artistes.css"/>
+  <title>Choisissez votre artiste préféré</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+<body>
+  <main>
+    <h1 class="h1">Choisissez votre artiste préféré</h1>
+    <p class="lead">
+      Choisissez un artiste pour co-créer à partir de l'œuvre d'art que vous venez de créer.
+      Nous aurons besoin que vous sélectionniez votre œuvre préférée pour comprendre ce que vous aimez dans la signature. 
+      Le fait que vous ayez choisi un artiste est une bonne chose pour aller au-delà de ce que vous et IA avez fait. 
+      Si vous voulez avoir l'œuvre d'art exacte que vous avez créée,
+      vous pouvez revenir en arrière et sélectionner l’option « imprimer » et la faire imprimer sur une toile.
+    </p>
+    <section class="artist-list" role="list" aria-label="Liste des artistes">
+      <article tabindex="0" class="artist" role="listitem" aria-label="Indiana Brierley">
+        <img src="images/indiana.png" alt="Indiana" />
+        <span class="artist-name">Indiana Brierley</span>
+      </article>
+      <article tabindex="0" class="artist" role="listitem" aria-label="Lager">
+        <img src="images/lager.png" alt="Lager" />
+        <span class="artist-name">Lager</span>
+      </article>
+      <article tabindex="0" class="artist" role="listitem" aria-label="Anyo">
+        <img src="images/monkey.png" alt="Monkey" />
+        <span class="artist-name">Anyo</span>
+      </article>
+      <article tabindex="0" class="artist" role="listitem" aria-label="Timoh Garcia">
+        <img src="images/garcia.png" alt="Garcia" />
+        <span class="artist-name">Timoh Garcia</span>
+      </article>
+      <article tabindex="0" class="artist" role="listitem" aria-label="Sabrina Desmarteau">
+        <img src="images/sabrina.png" alt="sabrina" />
+        <span class="artist-name">Sabrina Desmarteau</span>
+      </article>
+    </section>
+
+    <h2 class="description-title">Description</h2>
+    <p class="description-text" id="artist-description" tabindex="0">
+      Indiana Briedley, a versatile artist based in Montreal, Quebec, Canada, embodies creativity across a variety of artistic mediums.
+      Born and raised in the Quebec metropolis in 1997, he stands out as an illustrator, muralist, painter, draftsman, and animator.
+      Nourished by Montreal’s culture, Indiana Briedley brings&hellip…
+    </p>
+
+    <section class="carousel-section" aria-label="Galerie d'oeuvres d'art">
+      <div class="carousel-container" aria-live="polite" aria-atomic="true">
+        <div class="carousel-track" id="carousel-track">
+          <div class="carousel-slide" tabindex="0" aria-label="PROTECTOR / Veille de nuit">
+            <img src="images/protector.png" alt="protector" />
+            <span class="art-title">PROTECTOR / Veille de nuit</span>
+          </div>
+          <div class="carousel-slide" tabindex="0" aria-label="LIBRARIAN / Bibliothécaire">
+            <img src="images/librarian.png" alt="LIBRARIAN" />
+            <span class="art-title">LIBRARIAN / Bibliothécaire</span>
+          </div>
+          <div class="carousel-slide" tabindex="0" aria-label="TWINS / Jumelles">
+            <img src="images/jumelies.png" alt="Jumelles" />
+            <span class="art-title">TWINS / Jumelles</span>
+          </div>
+          <div class="carousel-slide" tabindex="0" aria-label="Saint Micheal / Saint Michel">
+            <img src="images/saint-micheal.png" alt="saint" />
+            <span class="art-title">Saint Micheal / Saint Michel</span>
+          </div>
+          <div class="carousel-slide" tabindex="0" aria-label="PROTECTOR / Veille de nuit">
+            <img src="images/protector.png" alt="protector" />
+            <span class="art-title">PROTECTOR / Veille de nuit</span>
+          </div>
+          <div class="carousel-slide" tabindex="0" aria-label="LIBRARIAN / Bibliothécaire">
+            <img src="images/librarian.png" alt="LIBRARIAN" />
+            <span class="art-title">LIBRARIAN / Bibliothécaire</span>
+          </div>
+          <div class="carousel-slide" tabindex="0" aria-label="TWINS / Jumelles">
+            <img src="images/jumelies.png" alt="Jumelles" />
+            <span class="art-title">TWINS / Jumelles</span>
+          </div>
+          <div class="carousel-slide" tabindex="0" aria-label="Saint Micheal / Saint Michel">
+            <img src="images/saint-micheal.png" alt="saint" />
+            <span class="art-title">Saint Micheal / Saint Michel</span>
+          </div>
+        </div>
+        <button class="carousel-button prev" aria-label="Image précédente">&larr;</button>
+        <button class="carousel-button next" aria-label="Image suivante">&rarr;</button>
+      </div>
+    </section>
+
+   <div class="button-container">
+    <button type="button" aria-label="Retourner à la page d'accueil">
+      RETURN TO HOME PAGE
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+      <path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"></path>
+    </svg>
+    </button>
+  </div>
+  </main>
+<script src="artistes.js"></script> 
+</body>
+</html>
+
